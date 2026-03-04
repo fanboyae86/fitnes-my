@@ -3,7 +3,7 @@ import { getReports, getReportsCsvData } from "../actions";
 import { ReportsPageClient } from "./ReportsPageClient";
 
 export const metadata: Metadata = {
-  title: "Звіти | FitnessPro",
+  title: "Звіти | ОФККТ Fitness",
   description: "Аналітика відвідуваності та популярності занять.",
 };
 

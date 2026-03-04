@@ -5,7 +5,7 @@ import { SchedulePageClient } from "./SchedulePageClient";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Розклад занять | FitnessPro (адмін)",
+  title: "Розклад занять | ОФККТ Fitness (адмін)",
   description: "Тижневий розклад занять у фітнес-центрі.",
 };
 

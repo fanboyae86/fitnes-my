@@ -14,7 +14,7 @@ interface AttendancePageProps {
 }
 
 export const metadata: Metadata = {
-  title: "Відвідуваність заняття | FitnessPro",
+  title: "Відвідуваність заняття | ОФККТ Fitness",
   description: "Відмітка відвідуваності клієнтів на занятті.",
 };
 

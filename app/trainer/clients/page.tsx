@@ -4,7 +4,7 @@ import type { Metadata } from "next";
 import { ClientsPageClient } from "./ClientsPageClient";
 
 export const metadata: Metadata = {
-  title: "Мої клієнти | FitnessPro",
+  title: "Мої клієнти | ОФККТ Fitness",
   description: "Список клієнтів тренера та нотатки про прогрес.",
 };
 

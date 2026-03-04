@@ -8,15 +8,15 @@ begin;
 
 insert into auth.users (id, email, encrypted_password, email_confirmed_at, raw_user_meta_data)
 values
-  (gen_random_uuid(), 'admin@fitnesspro.test', crypt('password', gen_salt('bf')), now(), jsonb_build_object('full_name', 'Admin User', 'role', 'admin')),
-  (gen_random_uuid(), 'trainer1@fitnesspro.test', crypt('password', gen_salt('bf')), now(), jsonb_build_object('full_name', 'Іван Тренер', 'role', 'trainer')),
-  (gen_random_uuid(), 'trainer2@fitnesspro.test', crypt('password', gen_salt('bf')), now(), jsonb_build_object('full_name', 'Олена Тренер', 'role', 'trainer')),
-  (gen_random_uuid(), 'trainer3@fitnesspro.test', crypt('password', gen_salt('bf')), now(), jsonb_build_object('full_name', 'Петро Тренер', 'role', 'trainer')),
-  (gen_random_uuid(), 'client1@fitnesspro.test', crypt('password', gen_salt('bf')), now(), jsonb_build_object('full_name', 'Клієнт Один', 'role', 'client')),
-  (gen_random_uuid(), 'client2@fitnesspro.test', crypt('password', gen_salt('bf')), now(), jsonb_build_object('full_name', 'Клієнт Два', 'role', 'client')),
-  (gen_random_uuid(), 'client3@fitnesspro.test', crypt('password', gen_salt('bf')), now(), jsonb_build_object('full_name', 'Клієнт Три', 'role', 'client')),
-  (gen_random_uuid(), 'client4@fitnesspro.test', crypt('password', gen_salt('bf')), now(), jsonb_build_object('full_name', 'Клієнт Чотири', 'role', 'client')),
-  (gen_random_uuid(), 'client5@fitnesspro.test', crypt('password', gen_salt('bf')), now(), jsonb_build_object('full_name', 'Клієнт П’ять', 'role', 'client'));
+  (gen_random_uuid(), 'admin@ofkkt-fitness.test', crypt('password', gen_salt('bf')), now(), jsonb_build_object('full_name', 'Admin User', 'role', 'admin')),
+  (gen_random_uuid(), 'trainer1@ofkkt-fitness.test', crypt('password', gen_salt('bf')), now(), jsonb_build_object('full_name', 'Іван Тренер', 'role', 'trainer')),
+  (gen_random_uuid(), 'trainer2@ofkkt-fitness.test', crypt('password', gen_salt('bf')), now(), jsonb_build_object('full_name', 'Олена Тренер', 'role', 'trainer')),
+  (gen_random_uuid(), 'trainer3@ofkkt-fitness.test', crypt('password', gen_salt('bf')), now(), jsonb_build_object('full_name', 'Петро Тренер', 'role', 'trainer')),
+  (gen_random_uuid(), 'client1@ofkkt-fitness.test', crypt('password', gen_salt('bf')), now(), jsonb_build_object('full_name', 'Клієнт Один', 'role', 'client')),
+  (gen_random_uuid(), 'client2@ofkkt-fitness.test', crypt('password', gen_salt('bf')), now(), jsonb_build_object('full_name', 'Клієнт Два', 'role', 'client')),
+  (gen_random_uuid(), 'client3@ofkkt-fitness.test', crypt('password', gen_salt('bf')), now(), jsonb_build_object('full_name', 'Клієнт Три', 'role', 'client')),
+  (gen_random_uuid(), 'client4@ofkkt-fitness.test', crypt('password', gen_salt('bf')), now(), jsonb_build_object('full_name', 'Клієнт Чотири', 'role', 'client')),
+  (gen_random_uuid(), 'client5@ofkkt-fitness.test', crypt('password', gen_salt('bf')), now(), jsonb_build_object('full_name', 'Клієнт П’ять', 'role', 'client'));
 
 -- Collect generated ids
 with u as (
@@ -25,28 +25,28 @@ with u as (
     id
   from auth.users
   where email in (
-    'admin@fitnesspro.test',
-    'trainer1@fitnesspro.test',
-    'trainer2@fitnesspro.test',
-    'trainer3@fitnesspro.test',
-    'client1@fitnesspro.test',
-    'client2@fitnesspro.test',
-    'client3@fitnesspro.test',
-    'client4@fitnesspro.test',
-    'client5@fitnesspro.test'
+    'admin@ofkkt-fitness.test',
+    'trainer1@ofkkt-fitness.test',
+    'trainer2@ofkkt-fitness.test',
+    'trainer3@ofkkt-fitness.test',
+    'client1@ofkkt-fitness.test',
+    'client2@ofkkt-fitness.test',
+    'client3@ofkkt-fitness.test',
+    'client4@ofkkt-fitness.test',
+    'client5@ofkkt-fitness.test'
   )
 ),
 ids as (
   select
-    (select id from u where email = 'admin@fitnesspro.test') as admin_id,
-    (select id from u where email = 'trainer1@fitnesspro.test') as trainer1_id,
-    (select id from u where email = 'trainer2@fitnesspro.test') as trainer2_id,
-    (select id from u where email = 'trainer3@fitnesspro.test') as trainer3_id,
-    (select id from u where email = 'client1@fitnesspro.test') as client1_id,
-    (select id from u where email = 'client2@fitnesspro.test') as client2_id,
-    (select id from u where email = 'client3@fitnesspro.test') as client3_id,
-    (select id from u where email = 'client4@fitnesspro.test') as client4_id,
-    (select id from u where email = 'client5@fitnesspro.test') as client5_id
+    (select id from u where email = 'admin@ofkkt-fitness.test') as admin_id,
+    (select id from u where email = 'trainer1@ofkkt-fitness.test') as trainer1_id,
+    (select id from u where email = 'trainer2@ofkkt-fitness.test') as trainer2_id,
+    (select id from u where email = 'trainer3@ofkkt-fitness.test') as trainer3_id,
+    (select id from u where email = 'client1@ofkkt-fitness.test') as client1_id,
+    (select id from u where email = 'client2@ofkkt-fitness.test') as client2_id,
+    (select id from u where email = 'client3@ofkkt-fitness.test') as client3_id,
+    (select id from u where email = 'client4@ofkkt-fitness.test') as client4_id,
+    (select id from u where email = 'client5@ofkkt-fitness.test') as client5_id
 )
 -- Insert trainers details
 insert into public.trainers (id, specialization, bio, experience_years, rating)
@@ -87,11 +87,11 @@ with plans as (
 ),
 ids as (
   select
-    (select id from auth.users where email = 'client1@fitnesspro.test') as client1_id,
-    (select id from auth.users where email = 'client2@fitnesspro.test') as client2_id,
-    (select id from auth.users where email = 'client3@fitnesspro.test') as client3_id,
-    (select id from auth.users where email = 'client4@fitnesspro.test') as client4_id,
-    (select id from auth.users where email = 'client5@fitnesspro.test') as client5_id,
+    (select id from auth.users where email = 'client1@ofkkt-fitness.test') as client1_id,
+    (select id from auth.users where email = 'client2@ofkkt-fitness.test') as client2_id,
+    (select id from auth.users where email = 'client3@ofkkt-fitness.test') as client3_id,
+    (select id from auth.users where email = 'client4@ofkkt-fitness.test') as client4_id,
+    (select id from auth.users where email = 'client5@ofkkt-fitness.test') as client5_id,
     (select id from plans where name = 'Базовий 30') as basic_id,
     (select id from plans where name = 'Стандарт 90') as standard_id,
     (select id from plans where name = 'Преміум 365') as premium_id
@@ -130,7 +130,7 @@ select
     when n <= 7 then 'Кардіо-сесія #' || (n - 4)
     else 'Йога-сесія #' || (n - 7)
   end as title,
-  'Заняття у фітнес-центрі FitnessPro.',
+  'Заняття у фітнес-центрі ОФККТ Fitness.',
   (current_date + interval '1 day')::timestamptz
     + ((n - 1) / 2) * interval '1 day'
     + ((n - 1) % 2) * interval '2 hours'
@@ -155,11 +155,11 @@ from slots, t;
 with
 clients as (
   select
-    (select id from auth.users where email = 'client1@fitnesspro.test') as c1,
-    (select id from auth.users where email = 'client2@fitnesspro.test') as c2,
-    (select id from auth.users where email = 'client3@fitnesspro.test') as c3,
-    (select id from auth.users where email = 'client4@fitnesspro.test') as c4,
-    (select id from auth.users where email = 'client5@fitnesspro.test') as c5
+    (select id from auth.users where email = 'client1@ofkkt-fitness.test') as c1,
+    (select id from auth.users where email = 'client2@ofkkt-fitness.test') as c2,
+    (select id from auth.users where email = 'client3@ofkkt-fitness.test') as c3,
+    (select id from auth.users where email = 'client4@ofkkt-fitness.test') as c4,
+    (select id from auth.users where email = 'client5@ofkkt-fitness.test') as c5
 ),
 classes as (
   select id, row_number() over (order by starts_at) as rn
@@ -200,9 +200,9 @@ clients as (
   select id, full_name from public.profiles
   where id in (
     select id from auth.users where email in (
-      'client1@fitnesspro.test',
-      'client2@fitnesspro.test',
-      'client3@fitnesspro.test'
+      'client1@ofkkt-fitness.test',
+      'client2@ofkkt-fitness.test',
+      'client3@ofkkt-fitness.test'
     )
   )
 ),

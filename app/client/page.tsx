@@ -19,7 +19,7 @@ import Link from "next/link";
 import type { MembershipStatus } from "@/lib/types";
 
 export const metadata: Metadata = {
-  title: "Кабінет клієнта | FitnessPro",
+  title: "Кабінет клієнта | ОФККТ Fitness",
   description: "Керуйте своїм абонементом та записами на заняття.",
 };
 

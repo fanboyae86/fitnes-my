@@ -9,7 +9,7 @@ import type { Metadata } from "next";
 import { PlansPageClient } from "./PlansPageClient";
 
 export const metadata: Metadata = {
-  title: "Тарифні плани | FitnessPro",
+  title: "Тарифні плани | ОФККТ Fitness",
   description: "Налаштування тарифних планів фітнес-центру.",
 };
 

@@ -7,7 +7,7 @@ interface TrainerHomePageProps {
 }
 
 export const metadata: Metadata = {
-  title: "Мій розклад | FitnessPro",
+  title: "Мій розклад | ОФККТ Fitness",
   description: "Розклад занять тренера на сьогодні та тиждень.",
 };
 

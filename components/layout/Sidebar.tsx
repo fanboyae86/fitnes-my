@@ -72,7 +72,7 @@ export function Sidebar({ role, user }: SidebarProps) {
             FP
           </div>
           <p className="text-sm font-semibold text-slate-900">
-            FitnessPro
+            ОФККТ Fitness
           </p>
         </div>
 

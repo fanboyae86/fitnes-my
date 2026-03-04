@@ -9,7 +9,7 @@ import type { Metadata } from "next";
 import { TrainersPageClient } from "./TrainersPageClient";
 
 export const metadata: Metadata = {
-  title: "Тренери | FitnessPro",
+  title: "Тренери | ОФККТ Fitness",
   description: "Керування тренерами фітнес-центру.",
 };
 

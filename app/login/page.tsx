@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { LoginForm } from "./LoginForm";
 
 export const metadata: Metadata = {
-  title: "Увійти | FitnessPro",
+  title: "Увійти | ОФККТ Fitness",
 };
 
 const HERO_IMAGE =
@@ -26,7 +26,7 @@ export default function LoginPage() {
         {/* Logo */}
         <div className="absolute left-8 top-6 flex items-center gap-2">
           <span className="text-2xl font-bold text-white">
-            FitnessPro
+            ОФККТ Fitness
           </span>
           <span className="h-2 w-2 rounded-full bg-primary-500" />
         </div>
@@ -57,7 +57,7 @@ export default function LoginPage() {
           <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/60 via-black/10 to-transparent" />
           <div className="absolute left-4 top-4 flex items-center gap-2">
             <span className="text-xl font-bold text-white">
-              FitnessPro
+              ОФККТ Fitness
             </span>
             <span className="h-2 w-2 rounded-full bg-primary-500" />
           </div>

@@ -1,6 +1,6 @@
-# Supabase міграції для FitnessPro
+# Supabase міграції для ОФККТ Fitness
 
-Ця папка містить SQL-скрипти для створення та наповнення бази даних фітнес-застосунку **FitnessPro**.
+Ця папка містить SQL-скрипти для створення та наповнення бази даних фітнес-застосунку **ОФККТ Fitness**.
 
 ## Файли
 
@@ -40,9 +40,9 @@
 
 6. **Тестові користувачі**
    - Створюються користувачі з email:
-     - `admin@fitnesspro.test`
-     - `trainer1@fitnesspro.test`, `trainer2@fitnesspro.test`, `trainer3@fitnesspro.test`
-     - `client1@fitnesspro.test` … `client5@fitnesspro.test`
+     - `admin@ofkkt-fitness.test`
+     - `trainer1@ofkkt-fitness.test`, `trainer2@ofkkt-fitness.test`, `trainer3@ofkkt-fitness.test`
+     - `client1@ofkkt-fitness.test` … `client5@ofkkt-fitness.test`
    - Пароль у прикладі — `"password"` (захешований на рівні БД через `crypt`).
    - Після успішного запуску `seed.sql` в `Table editor` ти побачиш:
      - 1 адміністратора (`profiles.role = 'admin'`)

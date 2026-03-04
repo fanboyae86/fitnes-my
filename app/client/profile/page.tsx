@@ -15,7 +15,7 @@ import { Avatar } from "@/components/ui/Avatar";
 import { formatDate } from "@/lib/utils";
 
 export const metadata: Metadata = {
-  title: "Профіль | FitnessPro",
+  title: "Профіль | ОФККТ Fitness",
   description: "Особистий профіль клієнта.",
 };
 

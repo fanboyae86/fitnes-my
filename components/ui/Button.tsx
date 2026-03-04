@@ -17,13 +17,13 @@ export interface ButtonProps
 
 const variantClasses: Record<ButtonVariant, string> = {
   primary:
-    "bg-brand-600 text-white shadow-sm hover:bg-brand-700 focus-visible:outline-brand-600",
+    "bg-orange-500 hover:bg-orange-600 text-white shadow-sm active:scale-95 transition-all",
   secondary:
-    "bg-white text-brand-700 border border-brand-100 hover:bg-brand-50 focus-visible:outline-brand-600",
+    "bg-white hover:bg-gray-50 text-gray-700 border border-gray-200 active:scale-95 transition-all",
   danger:
-    "bg-red-600 text-white shadow-sm hover:bg-red-700 focus-visible:outline-red-600",
+    "bg-red-500 hover:bg-red-600 text-white active:scale-95 transition-all",
   ghost:
-    "bg-transparent text-brand-700 hover:bg-brand-50 focus-visible:outline-brand-600",
+    "bg-transparent hover:bg-gray-100 text-gray-600 active:scale-95 transition-all",
 };
 
 const sizeClasses: Record<ButtonSize, string> = {
@@ -49,7 +49,7 @@ export function Button({
   return (
     <button
       className={cn(
-        "inline-flex items-center justify-center gap-2 rounded-lg font-medium transition-colors transition-transform focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 hover:scale-[1.02] disabled:cursor-not-allowed disabled:opacity-60",
+        "inline-flex items-center justify-center gap-2 rounded-lg font-medium focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 disabled:cursor-not-allowed disabled:opacity-60",
         variantClasses[variant],
         sizeClasses[size],
         fullWidth && "w-full",

@@ -15,7 +15,7 @@ interface ClientSchedulePageProps {
 }
 
 export const metadata: Metadata = {
-  title: "Розклад занять | FitnessPro",
+  title: "Розклад занять | ОФККТ Fitness",
   description: "Запишіться на групові та персональні заняття.",
 };
 

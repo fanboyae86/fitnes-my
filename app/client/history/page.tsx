@@ -3,7 +3,7 @@ import { getMyHistory, getMyProgress } from "../actions";
 import { HistoryPageClient } from "./HistoryPageClient";
 
 export const metadata: Metadata = {
-  title: "Історія та прогрес | FitnessPro",
+  title: "Історія та прогрес | ОФККТ Fitness",
   description: "Перегляд відвіданих занять та нотаток тренера.",
 };
 

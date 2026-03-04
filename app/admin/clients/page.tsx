@@ -4,7 +4,7 @@ import { createClientUser, getClients, getTrainers, getPlans, updateClient } fro
 import { ClientsPageClient } from "./ClientsPageClient";
 
 export const metadata: Metadata = {
-  title: "Клієнти | FitnessPro",
+  title: "Клієнти | ОФККТ Fitness",
   description: "Перегляд клієнтів та їхніх абонементів.",
 };
 

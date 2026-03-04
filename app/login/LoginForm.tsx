@@ -102,7 +102,7 @@ export function LoginForm() {
       </form>
 
       <p className="mt-6 text-center text-xs text-slate-400">
-        FitnessPro © 2026
+        ОФККТ Fitness © 2026
       </p>
     </Card>
   );

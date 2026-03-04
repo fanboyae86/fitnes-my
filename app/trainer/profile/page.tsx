@@ -10,7 +10,7 @@ import { Card } from "@/components/ui/Card";
 import { LogoutButton } from "@/components/auth/LogoutButton";
 
 export const metadata: Metadata = {
-  title: "Профіль тренера | FitnessPro",
+  title: "Профіль тренера | ОФККТ Fitness",
   description: "Особистий профіль тренера.",
 };
 

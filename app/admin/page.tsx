@@ -15,7 +15,7 @@ import { EmptyState } from "@/components/ui/EmptyState";
 import { daysLeft } from "@/lib/utils";
 
 export const metadata: Metadata = {
-  title: "Адмін-панель | FitnessPro",
+  title: "Адмін-панель | ОФККТ Fitness",
   description: "Панель адміністратора фітнес-центру з основною статистикою.",
 };
 
